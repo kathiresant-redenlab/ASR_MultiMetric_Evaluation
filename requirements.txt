@@ -1,0 +1,6 @@
+pandas
+numpy
+stanza
+sentence-transformers
+python-Levenshtein
+scikit-learn
